@@ -1,0 +1,15 @@
+#Created automatically when the project is build
+.vs/
+bin/
+obj/
+
+Decentralised_medical_Api.csproj.user
+
+#Security stuff
+appsettings.json
+
+#The project will run without this.
+Decentralised_medical_Api.http
+
+#Logs
+Logs/
